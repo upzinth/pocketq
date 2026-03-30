@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-03-28",
+    "totalCustomers": 142,
+    "averageWaitMinutes": 11,
+    "peakWindow": "10:00-11:00",
+    "bottleneck": "Billing counters",
+    "recommendation": "Open one extra billing counter during the morning peak."
+  },
+  {
+    "date": "2026-03-29",
+    "totalCustomers": 168,
+    "averageWaitMinutes": 14,
+    "peakWindow": "09:30-11:30",
+    "bottleneck": "General consultation",
+    "recommendation": "Reassign one floating staff member to intake screening."
+  },
+  {
+    "date": "2026-03-30",
+    "totalCustomers": 155,
+    "averageWaitMinutes": 9,
+    "peakWindow": "10:00-10:45",
+    "bottleneck": "Pharmacy handoff",
+    "recommendation": "Notify customers before doctor completion to reduce idle pharmacy arrivals."
+  }
+]

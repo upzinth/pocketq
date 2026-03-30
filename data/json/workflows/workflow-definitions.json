@@ -1,0 +1,21 @@
+[
+  {
+    "id": "hospital-general",
+    "serviceType": "General Checkup",
+    "steps": [
+      { "id": "register", "name": "Registration", "estimatedMinutes": 3, "counters": ["C1"] },
+      { "id": "triage", "name": "Vitals & Screening", "estimatedMinutes": 5, "counters": ["C2"] },
+      { "id": "doctor", "name": "Doctor Consultation", "estimatedMinutes": 15, "counters": ["C2"] },
+      { "id": "payment", "name": "Billing", "estimatedMinutes": 4, "counters": ["C1"] }
+    ]
+  },
+  {
+    "id": "hospital-urgent",
+    "serviceType": "Urgent Care",
+    "steps": [
+      { "id": "rapid-register", "name": "Rapid Registration", "estimatedMinutes": 2, "counters": ["U1"] },
+      { "id": "urgent-doctor", "name": "Immediate Consultation", "estimatedMinutes": 12, "counters": ["U1"] },
+      { "id": "medication", "name": "Medication", "estimatedMinutes": 6, "counters": ["U1"] }
+    ]
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "companyName": "PocketQ",
+  "logoText": "PocketQ",
+  "navigation": [
+    { "label": "Features", "href": "/features" },
+    { "label": "Industries", "href": "/industries" },
+    { "label": "Pricing", "href": "/pricing" },
+    { "label": "FAQ", "href": "/faq" },
+    { "label": "Dashboard", "href": "/dashboard" }
+  ],
+  "hero": {
+    "eyebrow": "AI Queue Operations",
+    "title": "Build a full PocketQ-style platform with SEO, queue orchestration, and analytics in one stack.",
+    "description": "Launch a search-friendly public website, real-time queue workflows, and executive dashboards from a single Next.js codebase powered by structured JSON content.",
+    "ctaPrimary": { "label": "Explore Queue Demo", "href": "/app/queue" },
+    "ctaSecondary": { "label": "View Analytics", "href": "/dashboard" },
+    "image": {
+      "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Modern operations team reviewing queue analytics on large screens"
+    },
+    "stats": [
+      { "label": "Average wait reduction", "value": "-38%" },
+      { "label": "Daily tickets orchestrated", "value": "1,250+" },
+      { "label": "Service workflows supported", "value": "24" }
+    ]
+  },
+  "features": [
+    {
+      "title": "Queue orchestration",
+      "description": "Create tickets, prioritize urgent customers, and automate next-call logic across counters.",
+      "href": "/features"
+    },
+    {
+      "title": "Workflow routing",
+      "description": "Move customers through multi-step services such as registration, consultation, payment, and fulfillment.",
+      "href": "/features"
+    },
+    {
+      "title": "Analytics & prediction",
+      "description": "Track bottlenecks, staff load, and forecast peak windows before the crowd arrives.",
+      "href": "/dashboard"
+    }
+  ],
+  "industries": [
+    {
+      "slug": "hospital",
+      "title": "Hospital & Clinic",
+      "description": "Coordinate triage, vitals, doctor visits, pharmacy, and billing with one workflow engine.",
+      "highlights": ["Multi-step routing", "Urgent priority handling", "Department handoff visibility"]
+    },
+    {
+      "slug": "restaurant",
+      "title": "Restaurant",
+      "description": "Blend waitlists, table availability, and smart calling into a smooth dining experience.",
+      "highlights": ["Queue + table logic", "Return-before-loss notifications", "Peak time forecasting"]
+    },
+    {
+      "slug": "retail",
+      "title": "Retail & Service Centers",
+      "description": "Manage service counters, returns, VIP lanes, and real-time customer expectations.",
+      "highlights": ["Counter balancing", "Localized ticket flows", "SLA tracking"]
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Starter",
+      "price": "$79/mo",
+      "description": "Best for single-location operations validating a digital queue model.",
+      "features": ["1 branch", "Queue dashboard", "Basic reporting", "JSON content toolkit"],
+      "ctaLabel": "Start Starter"
+    },
+    {
+      "name": "Growth",
+      "price": "$249/mo",
+      "description": "For growing teams needing workflow routing, predictive insights, and richer SEO pages.",
+      "features": ["5 branches", "Workflow routing", "Analytics dashboard", "Notification events"],
+      "ctaLabel": "Choose Growth"
+    },
+    {
+      "name": "Enterprise",
+      "price": "Custom",
+      "description": "For advanced operations that need integrations, multiple business logics, and governance.",
+      "features": ["Unlimited branches", "Custom workflows", "API integration", "Dedicated support"],
+      "ctaLabel": "Talk to Sales"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can PocketQ start with JSON data before moving to a database?",
+      "answer": "Yes. This starter architecture stores structured content and operational mock data as JSON first, so you can validate flows before upgrading to a production database."
+    },
+    {
+      "question": "Is this architecture SEO-friendly?",
+      "answer": "Yes. Every key page supports metadata, Open Graph tags, semantic HTML, breadcrumbs, and image optimization using Next.js best practices."
+    },
+    {
+      "question": "Can I adapt the workflows for hospitals, restaurants, or service centers?",
+      "answer": "Yes. The app includes configurable workflow JSON files so you can define steps, counters, and service-specific business logic per industry."
+    }
+  ]
+}

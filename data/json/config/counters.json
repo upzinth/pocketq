@@ -1,0 +1,34 @@
+[
+  {
+    "id": "C1",
+    "name": "Counter 1",
+    "services": ["General Checkup", "Billing"],
+    "status": "open",
+    "staffName": "Nurse May",
+    "queueLength": 4
+  },
+  {
+    "id": "C2",
+    "name": "Counter 2",
+    "services": ["General Checkup"],
+    "status": "busy",
+    "staffName": "Officer Pond",
+    "queueLength": 6
+  },
+  {
+    "id": "U1",
+    "name": "Urgent Desk",
+    "services": ["Urgent Care"],
+    "status": "open",
+    "staffName": "Nurse Jane",
+    "queueLength": 2
+  },
+  {
+    "id": "V1",
+    "name": "VIP Lounge",
+    "services": ["VIP Service"],
+    "status": "open",
+    "staffName": "Concierge Art",
+    "queueLength": 1
+  }
+]

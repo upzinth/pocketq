@@ -1,0 +1,23 @@
+[
+  {
+    "id": "general-checkup",
+    "label": "General Checkup",
+    "priority": "normal",
+    "averageServiceMinutes": 8,
+    "supportedCounters": ["C1", "C2"]
+  },
+  {
+    "id": "urgent-care",
+    "label": "Urgent Care",
+    "priority": "urgent",
+    "averageServiceMinutes": 12,
+    "supportedCounters": ["U1"]
+  },
+  {
+    "id": "vip-service",
+    "label": "VIP Service",
+    "priority": "vip",
+    "averageServiceMinutes": 10,
+    "supportedCounters": ["V1"]
+  }
+]

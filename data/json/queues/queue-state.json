@@ -1,0 +1,91 @@
+{
+  "generatedAt": "2026-03-30T08:00:00.000Z",
+  "currentServing": [
+    {
+      "ticketNumber": "A011",
+      "customerName": "Narin",
+      "serviceType": "General Checkup",
+      "priority": "normal",
+      "status": "serving",
+      "counterId": "C1",
+      "estimatedWaitMinutes": 0,
+      "createdAt": "2026-03-30T07:42:00.000Z"
+    },
+    {
+      "ticketNumber": "U003",
+      "customerName": "Mali",
+      "serviceType": "Urgent Care",
+      "priority": "urgent",
+      "status": "serving",
+      "counterId": "U1",
+      "estimatedWaitMinutes": 0,
+      "createdAt": "2026-03-30T07:50:00.000Z"
+    }
+  ],
+  "waitingTickets": [
+    {
+      "ticketNumber": "V001",
+      "customerName": "Tan",
+      "serviceType": "VIP Service",
+      "priority": "vip",
+      "status": "waiting",
+      "counterId": "V1",
+      "estimatedWaitMinutes": 2,
+      "createdAt": "2026-03-30T07:58:00.000Z"
+    },
+    {
+      "ticketNumber": "A012",
+      "customerName": "Pim",
+      "serviceType": "General Checkup",
+      "priority": "normal",
+      "status": "waiting",
+      "counterId": "C2",
+      "estimatedWaitMinutes": 8,
+      "createdAt": "2026-03-30T07:55:00.000Z"
+    },
+    {
+      "ticketNumber": "A013",
+      "customerName": "Boss",
+      "serviceType": "General Checkup",
+      "priority": "normal",
+      "status": "waiting",
+      "counterId": "C2",
+      "estimatedWaitMinutes": 14,
+      "createdAt": "2026-03-30T07:59:00.000Z"
+    }
+  ],
+  "counters": [
+    {
+      "id": "C1",
+      "name": "Counter 1",
+      "services": ["General Checkup", "Billing"],
+      "status": "open",
+      "staffName": "Nurse May",
+      "queueLength": 4
+    },
+    {
+      "id": "C2",
+      "name": "Counter 2",
+      "services": ["General Checkup"],
+      "status": "busy",
+      "staffName": "Officer Pond",
+      "queueLength": 6
+    },
+    {
+      "id": "U1",
+      "name": "Urgent Desk",
+      "services": ["Urgent Care"],
+      "status": "open",
+      "staffName": "Nurse Jane",
+      "queueLength": 2
+    },
+    {
+      "id": "V1",
+      "name": "VIP Lounge",
+      "services": ["VIP Service"],
+      "status": "open",
+      "staffName": "Concierge Art",
+      "queueLength": 1
+    }
+  ]
+}

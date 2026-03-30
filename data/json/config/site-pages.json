@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "/",
+    "title": "PocketQ | AI Queue Management Platform",
+    "description": "PocketQ combines SEO-ready marketing pages, queue workflows, and analytics dashboards in one Next.js platform."
+  },
+  {
+    "slug": "/features",
+    "title": "Queue orchestration, workflow routing, and analytics",
+    "description": "Discover PocketQ features for ticketing, smart counter operations, customer notifications, and executive reporting."
+  },
+  {
+    "slug": "/dashboard",
+    "title": "PocketQ Dashboard Demo",
+    "description": "Preview wait time analytics, bottleneck tracking, and predictive queue insights in the PocketQ dashboard."
+  }
+]
